@@ -11,7 +11,7 @@ Connects your AI app to [Workfile](https://workfile.io), so it can make a websit
 **Claude Code**
 
 ```
-claude plugin marketplace add Workfile-IO/workfile-plugin
+claude plugin marketplace add workfile-io/workfile-plugin
 claude plugin install workfile@workfile
 ```
 
