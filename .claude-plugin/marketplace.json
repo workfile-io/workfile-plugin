@@ -1,0 +1,15 @@
+{
+  "name": "workfile",
+  "description": "Workfile: build and edit your small-business website from Claude Code.",
+  "owner": {
+    "name": "Workfile",
+    "email": "info@workfile.io"
+  },
+  "plugins": [
+    {
+      "name": "workfile",
+      "source": "./",
+      "description": "Build and edit your small-business website on Workfile."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "workfile": { "type": "http", "url": "https://workfile.io/mcp" }
+  }
+}

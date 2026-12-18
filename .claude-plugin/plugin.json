@@ -1,0 +1,15 @@
+{
+  "name": "workfile",
+  "displayName": "Workfile",
+  "version": "1.0.0",
+  "description": "Build and edit your small-business website on Workfile. Your facts become content you can change yourself; drafts stay private until you publish.",
+  "author": { "name": "Workfile", "email": "info@workfile.io", "url": "https://workfile.io" },
+  "homepage": "https://workfile.io/docs/build-with-ai",
+  "documentationUrl": "https://workfile.io/docs/build-with-ai",
+  "supportUrl": "mailto:info@workfile.io",
+  "privacyPolicyUrl": "https://workfile.io/privacy",
+  "termsOfServiceUrl": "https://workfile.io/terms",
+  "icon": "assets/logo.png",
+  "license": "MIT",
+  "keywords": ["website", "small business", "website builder"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "workfile",
+  "displayName": "Workfile",
+  "shortDescription": "Your small-business website",
+  "description": "Workfile makes websites for small businesses. Ask for a site for your shop, clinic, studio or bakery: your real details (products, prices, hours, contact) are saved as content, the pages are written on Workfile's design system and checked on phone and laptop, and you see the draft before anything goes live. You choose which sites the app may work on and whether it may publish; every change can be undone. The work uses your own AI plan, not Workfile credits.",
+  "developer": "Workfile",
+  "category": "Business & Operations",
+  "websiteUrl": "https://workfile.io",
+  "supportUrl": "mailto:info@workfile.io",
+  "privacyPolicyUrl": "https://workfile.io/privacy",
+  "termsOfServiceUrl": "https://workfile.io/terms",
+  "interface": { "logo": "assets/logo.png", "composerIcon": "assets/logo.png" },
+  "starterPrompts": ["Make a website for my business", "Change my prices or opening hours", "Check my site on a phone"],
+  "publication": { "countries": ["IN"] }
+}
